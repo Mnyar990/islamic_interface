@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <title>واجهة إحصاء العاملين</title>
+  <!-- تضمين ملف الأنماط -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- تضمين مكتبة SheetJS للتعامل مع ملفات إكسل -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>واجهة إدخال بيانات إحصاء العاملين في المساجد</h1>
+  </header>
+  <main>
+    <form id="dataForm">
+      <label>الاسم الثلاثي
+        <input type="text" name="name" required />
+      </label>
+      <label>الرقم الوطني
+        <input type="text" name="national" required />
+      </label>
+      <label>المديرية
+        <input type="text" name="directorate" />
+      </label>
+      <label>الشعبة
+        <input type="text" name="division" />
+      </label>
+      <label>المكتب
+        <input type="text" name="office" />
+      </label>
+      <label>الوضع الوظيفي للعامل
+        <select name="jobStatus">
+          <option value="على رأس عمله">على رأس عمله</option>
+          <option value="مفصول مؤقت">مفصول مؤقت</option>
+          <option value="إجازة">إجازة</option>
+        </select>
+      </label>
+      <label>اسم المسجد
+        <input type="text" name="mosque" />
+      </label>
+      <label>المدينة / القرية
+        <input type="text" name="city" />
+      </label>
+      <label>مكانه
+        <input type="text" name="location" />
+      </label>
+      <label>طبيعة الكفالة
+        <select name="sponsorship">
+          <option value="راتب كامل">راتب كامل</option>
+          <option value="راتب جزئي">راتب جزئي</option>
+          <option value="غير مكفول">غير مكفول</option>
+        </select>
+      </label>
+      <label>المسمى الوظيفي
+        <select name="jobTitle">
+          <option value="خطيب">خطيب</option>
+          <option value="إمام">إمام</option>
+          <option value="مؤذن">مؤذن</option>
+          <option value="خادم">خادم</option>
+        </select>
+      </label>
+      <label>الشهادة الدراسية
+        <select name="certificate">
+          <option value="دكتوراه">دكتوراه</option>
+          <option value="ماجستير">ماجستير</option>
+          <option value="إجازة ثانوية">إجازة ثانوية</option>
+          <option value="إعدادية">إعدادية</option>
+          <option value="لا يحمل شهادة">لا يحمل شهادة</option>
+        </select>
+      </label>
+      <label>فئة المسجد
+        <input type="text" name="category" />
+      </label>
+      <label>المحفوظ من القرآن
+        <input type="text" name="quranMemorized" />
+      </label>
+      <label>إجمالي الراتب دولار
+        <input type="number" name="salaryDollar" step="0.01" />
+      </label>
+      <label>إجمالي الراتب سوري
+        <input type="number" name="salarySyrian" step="0.01" />
+      </label>
+      <label>رقم الحساب
+        <input type="text" name="accountNumber" />
+      </label>
+      <button type="submit">حفظ وتحديث الملف</button>
+    </form>
+  </main>
+  <!-- تضمين ملف الجافا سكريبت -->
+  <script src="script.js"></script>
+</body>
+</html>
